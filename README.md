@@ -1,5 +1,7 @@
 # 🐸 蚪蚪桌宠 | Doudou Desktop Pet
-
+<p align="center">
+  <img src="./蚪蚪桌宠：萌趣桌面陪伴展板.png" width="800" alt="蚪蚪桌宠宣传图">
+</p>
 > 咕噜咕噜！人，蚪蚪来陪你啦！
 
 ## 关于蚪蚪
